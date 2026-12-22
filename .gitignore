@@ -1,11 +1,25 @@
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
 # Virtual environments
-.venv
+.venv/
+venv/
+
+# Secrets / local config (never commit)
 .env
+.env.*
+!.env.example
+
+# Tooling / IDE / OS
+.claude/
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
